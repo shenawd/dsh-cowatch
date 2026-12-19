@@ -1,0 +1,45 @@
+﻿{
+    "name":  "dsh-cowatch",
+    "version":  "0.3.2",
+    "private":  false,
+    "description":  "陪看：离线把本地视频打成 160×120 / 6fps WebP 帧包 + 实时抓帧（高置信全屏竖屏自动裁切为 240 高竖图，其余回退 160×120；支持 monitorIndex 选副屏，HUD 跟随所选屏）",
+    "type":  "module",
+    "main":  "index.js",
+    "exports":  {
+                    ".":  "./index.js",
+                    "./package.json":  "./package.json",
+                    "./locale/*.json":  "./locale/*.json",
+                    "./icon":  "./icon.svg"
+                },
+    "files":  [
+                  "index.js",
+                  "lib",
+                  "worker.py",
+                  "live_worker.py",
+                  "autocrop_core.py",
+                  "hud.ps1",
+                  "cordis.patch.yml",
+                  "locale/*.json",
+                  "docs",
+                  "icon.svg",
+                  "README.md",
+                  "CHANGELOG.md",
+                  "TESTING.md",
+                  "LICENSE"
+              ],
+    "keywords":  [
+                     "dsh-plugin",
+                     "screen-capture",
+                     "video-frames",
+                     "windows"
+                 ],
+    "dsh":  {
+                "bundle":  {
+                               "patch":  "./cordis.patch.yml"
+                           }
+            },
+    "os":  [
+               "win32"
+           ],
+    "license":  "MIT"
+}

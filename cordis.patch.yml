@@ -1,0 +1,6 @@
+# dsh-cowatch · 陪看打包器（最小工具插件）
+# 只注册一个 Host 工具 cowatch_pack；不注册任何 UI 页面/视频窗口。
+- insert:
+    - id: dsh-cowatch
+      name: 'dsh-cowatch'
+      config: {}

@@ -1,0 +1,19 @@
+# runtime outputs / frames / logs / secrets
+runs/
+out/
+frames/
+live_*/
+selftest-runs/
+*.log
+*.tmp
+*.webp
+*.png
+*.jpg
+*.jpeg
+.env
+.env.*
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+Thumbs.db

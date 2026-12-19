@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Cowatch packer",
+    "description": "Packs a local video (optionally with start/end seconds) into 120P full-colour 6fps WebP80 frames + manifest + token estimate in the background, with a single-line HUD shown while packing and hidden on finish or error.",
+    "detail": "docs/DETAIL.md"
+  }
+}

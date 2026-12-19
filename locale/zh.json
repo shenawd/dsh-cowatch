@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "陪看打包器",
+    "description": "给本地视频路径（可带起止秒），后台无窗口打成 120P 全彩 6fps WebP80 帧包 + manifest + tk 估算；打包时屏幕右上角只显示一行「大肥鱼正在陪看中」，结束/出错收起。",
+    "detail": "docs/DETAIL.md"
+  }
+}
